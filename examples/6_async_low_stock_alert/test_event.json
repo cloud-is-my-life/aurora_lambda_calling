@@ -1,0 +1,6 @@
+{
+  "event": "stock_decreased",
+  "sku": "SKU-A100",
+  "new_qty": 3,
+  "threshold_qty": 5
+}

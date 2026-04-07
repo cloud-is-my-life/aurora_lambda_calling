@@ -1,0 +1,6 @@
+{
+  "event": "status_changed",
+  "order_id": 12345,
+  "old_status": "pending",
+  "new_status": "shipped"
+}

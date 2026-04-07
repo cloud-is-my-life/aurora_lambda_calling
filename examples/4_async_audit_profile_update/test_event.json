@@ -1,0 +1,8 @@
+{
+  "event": "profile_updated",
+  "user_id": 7001,
+  "old_nickname": "oldnick",
+  "new_nickname": "newnick",
+  "old_phone": "010-1234-5678",
+  "new_phone": "010-9876-5432"
+}

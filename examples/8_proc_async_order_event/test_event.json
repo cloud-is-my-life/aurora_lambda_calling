@@ -1,0 +1,5 @@
+{
+  "event": "order_shipped",
+  "order_id": 99001,
+  "channel": "sms"
+}

@@ -1,0 +1,5 @@
+{
+  "event": "order_dispatched",
+  "order_id": 88001,
+  "amount": 49900
+}
